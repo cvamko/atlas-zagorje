@@ -397,26 +397,30 @@ details.more{border-top:1px solid var(--line);margin-top:8px;padding-top:6px}det
 </section>
 <section class="plate" id="corine" data-name="CORINE">
   <div class="txt">
-    <h2>Europska karta CORINE: promjene od 2000. do 2018.</h2>
-    <p>CORINE Land Cover europska je karta zemljišnog pokrova izrađena vizualnom interpretacijom satelitskih snimaka. Najmanja kartirana površina iznosi 25 ha, a najmanja kartirana promjena 5 ha. Zato CORINE ne vidi sitne parcele o kojima govori ostatak atlasa, pa se njezini podaci ovdje prikazuju odvojeno, a s klasifikacijom snimaka uspoređuju se samo trendovi.</p>
-    <p>Na toj razini Zagorje je mozaik: velik dio županije CORINE svrstava u miješane poljoprivredne razrede. Od 2000. do 2018. izdvajaju se tri trenda. Šikara u zapadnim i sjevernim brežuljcima prerasta u šumu, pašnjaka je sve manje, a izgrađene površine šire se, ponajviše uz dolinu Krapine i autocestu A2.</p>
-    <div class="card" style="margin:18px 0"><b>Što CORINE potvrđuje</b>
+    <h2>Europske karte CORINE i CLC+: provjera atlasa i promjene nakon 2011.</h2>
+    <p>CORINE Land Cover (2000. i 2018.) i noviji CLC+ Backbone (2018. i 2023.) europske su karte zemljišnog pokrova. CORINE kartira površine od najmanje 25 ha, a CLC+ ima piksele od 10 m, pa se može usporediti s klasifikacijom snimaka piksel po piksel. Obje karte ovdje služe za provjeru nalaza atlasa i za praćenje promjena nakon razdoblja analize.</p>
+    <div class="card" style="margin:18px 0"><b>Što potvrđuju</b>
       <ul class="notes" style="margin-top:8px">
-        <li><b>Raspored šuma.</b> Velike šume Ivanščice, Strahinjščice, Macelja i Medvednice na CORINE-u su gotovo na istim mjestima kao u klasifikaciji snimaka, što potvrđuje kartiranje šuma u atlasu.</li>
-        <li><b>Sitni posjedi.</b> Većinu poljoprivrednog prostora CORINE ne može razdvojiti na oranice i livade, nego ga svrstava u miješane razrede. To potvrđuje koliko je zagorski krajolik usitnjen i zašto je za njega bilo potrebno vlastito kartiranje.</li>
-        <li><b>Izgradnja u dolinama.</b> Nove izgrađene površine nastaju u dolini Krapine i uz glavne ceste, kao i u klasifikaciji, i to se nastavlja nakon 2011.</li>
+        <li><b>Raspored šuma.</b> Velike šume Ivanščice, Strahinjščice, Macelja i Medvednice na obje su karte na istim mjestima kao u klasifikaciji snimaka.</li>
+        <li><b>Zarastanje je trajno.</b> Travnjaci koji su do 2011. zarasli u šumu i dalje su pod šumom.</li>
+        <li><b>Zarasta ondje gdje je atlas pokazao.</b> Najviše zarasta zemljište uz rubove šume te na višem i strmijem terenu.</li>
+        <li><b>Obrada ostaje u dolinama.</b> I na karti CLC+ oranica je sve manje što je teren viši.</li>
+        <li><b>Dio posječene šume ponovno zarasta.</b> Znatan dio šume posječene između 1991. i 2011. ponovno je pod drvećem, ali ne sav.</li>
       </ul></div>
-    <div class="card" style="margin:18px 0"><b>Što CORINE dodaje nakon 2011.</b>
+    <div class="card" style="margin:18px 0"><b>Što se događa nakon 2011.</b>
       <ul class="notes" style="margin-top:8px">
         <li><b>Zarastanje se nastavlja.</b> U brdskom zapadu i sjeveru županije šikara prerasta u šumu. To je sljedeća faza sukcesije koju klasifikacija bilježi kao zarastanje travnjaka.</li>
         <li><b>Pašnjaka je sve manje.</b> To se uklapa u prestanak stočarenja opisan u poglavlju o stoci i livadama.</li>
+        <li><b>Gradi se u dolinama.</b> Izgrađene površine i dalje se šire uz dolinu Krapine, autocestu A2 i postojeća naselja, ponajviše oko Krapine, Zaboka, Oroslavja i Velikog Trgovišća.</li>
+        <li><b>Šumski pokrov se ustaljuje.</b> Sječa i zarastanje danas se gotovo poništavaju, pa se nastavlja smanjivanje gubitka šume iz 1990-ih i 2000-ih.</li>
       </ul></div>
-    <p>CORINE ne razlikuje oranice od travnjaka i ne bilježi promjene manje od 5 ha, pa ne može provjeriti promjene na razini parcela. Zbog drukčijeg mjerila daje i drukčije udjele pokrova, npr. manje šuma, jer male šumice svrstava u miješane razrede.</p>
-    <p class="src">CORINE Land Cover 2000. i 2018. (Copernicus Land Monitoring Service, EEA), izrezan na granice županije.</p>
+    <p class="src">CORINE Land Cover 2000. i 2018. i CLC+ Backbone 2018. i 2023. (Copernicus Land Monitoring Service, EEA), izrezani na granice županije. CLC+ je uspoređen s klasifikacijom snimaka 1991. i 2011. na mreži od 30 m.</p>
   </div>
   <div class="pic">
     <figure class="photo map"><img src="foto/corine-2000-2018.webp" alt="Karta promjena zemljišnog pokrova prema CORINE-u od 2000. do 2018." loading="lazy" width="1200" height="1068" style="background:transparent"><figcaption>Promjene prema CORINE-u od 2000. do 2018. Bijele crte su granice općina.</figcaption></figure>
     <div class="fig auto"><div style="font-weight:600;margin-bottom:10px">Trendovi glavnih razreda CORINE-a, 2000.–2018.</div><div id="clc-rows"></div></div>
+    <figure class="photo map"><img src="foto/klasifikacija-clcplus.webp" alt="Zemljišni pokrov 1991. i 2011. prema klasifikaciji snimaka i 2018. prema karti CLC+" loading="lazy" width="1200" height="379" style="background:transparent"><figcaption>Zemljišni pokrov 1991. i 2011. (klasifikacija snimaka) i 2018. (CLC+, razredi spojeni u iste kategorije).</figcaption></figure>
+    <div class="legend" style="margin-top:10px"><span><i style="background:var(--red)"></i>izgrađeno i ostalo</span><span><i style="background:var(--field)"></i>oranice</span><span><i style="background:var(--meadow)"></i>travnjaci</span><span><i style="background:var(--forest)"></i>šuma</span><span><i style="background:var(--shrub)"></i>niska drvenasta vegetacija (samo CLC+)</span></div>
   </div>
 </section>
 
